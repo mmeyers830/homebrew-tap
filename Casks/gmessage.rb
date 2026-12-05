@@ -1,6 +1,6 @@
 cask "gmessage" do
-  version "1.0.0"
-  sha256 "f6c3de28e03f4b8d98782e27d64da016a2da3332d000890522efc4c4e92829e0"
+  version "1.0.1"
+  sha256 "4e8241740ac636c2d403003321a9e13098b29bd39f9e6c5397fc7af1c9b03d54"
 
   url "https://github.com/mmeyers830/gmessage/releases/download/v#{version}/GMessage-#{version}-universal.zip"
   name "GMessage"
